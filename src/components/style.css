@@ -1,0 +1,176 @@
+#signbody{
+    place-items: center;
+    place-content: center;
+    text-align: center;
+}
+
+#signupcontainer{
+  /* background: rgb(9, 100, 2); */
+   background-color: rgba(214, 211, 211, 0.2);
+  backdrop-filter: blur(1px); 
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0px 5px 20px rgba(237, 236, 236, 0.2);
+  width: 90%;              
+  max-width: 400px;
+  text-align: center;
+  color: #fff;
+  border: #7e7d7d;
+  border-width: 100px;
+}
+
+#signupbutton{
+  position: static !important;  
+  display: block;
+  width:55%;
+  padding: 12px;
+  background: #2575fc;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin: 15px auto;
+}
+
+.signupcon p{
+  margin-top: 15px;
+  font-size: 14px;
+  color: #555;
+}
+
+.signupcon input{
+  width: 80%;
+  padding: 8px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border 0.3s;
+}
+
+/* Login CSS */
+#loginbody{
+    place-items: center;
+    place-content: center;
+    text-align: center;
+}
+
+
+#logincontainer{
+  /* background: rgb(9, 100, 2); */
+   background-color: rgba(214, 211, 211, 0.2);
+  backdrop-filter: blur(1px); 
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0px 5px 20px rgba(237, 236, 236, 0.2);
+  width: 90%;              
+  max-width: 400px;
+  text-align: center;
+  color: #fff;
+  border: #7e7d7d;
+  border-width: 100px;
+}
+
+#loginbutton{
+  position: static !important;  
+  display: block;
+  width:55%;
+  padding: 12px;
+  background: #2575fc;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin: 15px auto;
+}
+
+.logcon p{
+  margin-top: 15px;
+  font-size: 14px;
+  color: #555;
+}
+
+.logcon input{
+  width: 80%;
+  padding: 8px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border 0.3s;
+}
+
+
+
+/* Forgot CSS */
+#forgetbody{
+    place-items: center;
+    place-content: center;
+    text-align: center;
+}
+
+
+#forgetcontainer{
+  /* background: rgb(9, 100, 2); */
+   background-color: rgba(214, 211, 211, 0.2);
+  backdrop-filter: blur(1px); 
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0px 5px 20px rgba(237, 236, 236, 0.2);
+  width: 90%;              
+  max-width: 400px;
+  text-align: center;
+  color: #fff;
+  border: #7e7d7d;
+  border-width: 100px;
+}
+
+#resetpasswordbutton{
+  position: static !important;  
+  display: block;
+  width:55%;
+  padding: 12px;
+  background: #2575fc;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin: 15px auto;
+}
+
+#resetclose{
+  position: static !important;  
+  display: block;
+  width:55%;
+  padding: 10px;
+  background: #2575fc;
+  border: none;
+  border-radius: 4px;
+  color: #fff;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin: 15px auto;
+}
+
+.forgotcon p{
+  margin-top: 15px;
+  font-size: 14px;
+  color: #555;
+}
+
+.forgotcon input{
+  width: 80%;
+  padding: 8px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border 0.3s;
+}
